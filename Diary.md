@@ -1,4 +1,30 @@
+# Sat, 11th February
+
+# Fri, 10th February
+
+* Added **CommandControl** and **AxisControl** interfaces.
+ * I applied the Command Pattern.
+ * You can create a lot of commands for your buttons, keys and axis control.
+
+*  Added **ProfileControll** class.
+ *  It class encapsules a commands group and maps commands and buttons too.
+
+* Added **ListenerController** interface.
+ * It is the common interface between all controller. It use event listening.
+
+* Added **PollingController** interface.
+ * It is the common interface between all controller. It use event polling.
+
+* Added **XBox360PadListener** class.
+ * It a concrete class of **ListenerController**. It needs a **ProfileControl** instance.
+
+* Added **XBox360PadPooling** class.
+ * It a concrete class of **PollingController**. It needs a **ProfileControl** instance.
+
 # Thu, 9th February
+
+* **Experience** has been modified. You can now build a **Playable** with a specific level.
+* Added **Hero** class and **Mutant** class. Both inherit from **Playable**.
 
 * Added **Playable** interface.
  * it encapsules commom behavior between Heroes and Mutants.
@@ -6,7 +32,7 @@
 
 * Added **PlayableFactory** class.
  * It is responsible for creating Heroes and Mutants.
- * At this time, it only has *createHero()* method.
+ * It has *createHero()* method and *createPlayableFromJSON()* method.
 
 # Wed, 8th February
 
